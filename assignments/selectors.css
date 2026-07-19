@@ -140,6 +140,11 @@
     color:black;
 }
 
+#title3{
+    color:rgb(220, 84, 11);
+    text-align: center;
+}
+
 .em-container{
     display:flex;
     text-align:center;
@@ -197,5 +202,205 @@
     border:3px solid rgb(26, 208, 66);
     color:rgb(111, 97, 16);
     
+}
+
+#title4{
+    color:rgb(220, 84, 11);
+    text-align: center;
+}
+
+.food-container{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-bottom: 40px;
+
+
+}
+
+.dish{
+    margin-top: 100px;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+
+    border: 1px solid gray;
+    padding:25px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(205, 203, 203);
+}
+
+.d-img{
+    width:200px;
+}
+
+.d-desc{
+    color:brown;
+}
+.d-desc::first-letter{
+    font-size: 30px;
+}
+
+.order{
+    background-color: rgba(165, 42, 42, 0.764);
+    color:white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+.order:hover{
+    background-color: red;
+}
+
+.dish:nth-child(odd){
+    background-color: #f0cceb;
+}
+
+#title5{
+    color:rgb(37, 85, 227);
+    text-align: center;
+
+}
+
+.task-container{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.task{
+    margin-top: 100px;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    border: 1px solid gray;
+    padding:25px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(205, 203, 203);
+
+}
+
+.task-name{
+    color:rgb(9, 9, 168);
+}
+
+.t-desc{
+    color:rgb(22, 22, 75)
+}
+
+.submit-button{
+
+    background-color: rgba(4, 64, 245, 0.764);
+    color:white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+
+}
+
+.submit-button:hover{
+    background-color: rgb(214, 5, 134);
+}
+
+.t-desc::first-letter{
+    font-size: 20px;
+}
+
+.task:first-child::before{
+    content: "New Assignment";
+    background-color: rgb(36, 206, 36);
+    color:white;
+    border-radius: 10px;
+
+    padding:10px 15px;
+
+
+}
+
+.task:last-child::before{
+
+    content: "Deadline Soon";
+    background-color: rgb(240, 5, 5);
+    color:white;
+    border-radius: 10px;
+
+    padding:10px 15px;
+
+}
+
+.task:nth-child(odd){
+    background-color: #f0cceb;
+}
+
+
+
+header{
+    display: flex;
+    gap:100px;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+}
+
+#logo{
+    color:red;
+}
+
+nav a{
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    padding:20px;
+}
+
+nav a:hover{
+    font-size: 20px;
+}
+
+.netflix-container{
+    background-color: black;
+    width: auto;
+    height:700px;
+    
+
+}
+
+.text{
+    color:white;
+    margin-left: 20px;
+
+}
+
+.n-movies{
+    width:300px;
+
+}
+
+.movies{
+    display:flex;
+    justify-content: space-around;
+}
+
+.movie-name{
+    color:white;
+}
+
+.rating{
+    color:white;
+}
+
+.movie-card{
+    border:1px solid gray;
+    border-radius: 10px;
+    padding:20px 15px;
+}
+
+.movie-card:hover{
+     
+     background-color: rgb(20, 20, 20);
+     box-shadow: 10px 10px 20px rgb(30, 30, 30);
+
 }
 

@@ -1,0 +1,201 @@
+#title1{
+    color:rgb(32, 19, 106);
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    gap: 40px;
+   
+}
+
+.card{
+    border:1px solid rgb(178, 177, 177);
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(205, 203, 203);
+    
+    padding:15px 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.name{
+    color:rgb(129, 12, 12);
+    font-weight: bold;
+    
+}
+
+.description{
+    color:rgb(78, 27, 5)
+}
+
+.card:first-child::before{
+    content:"🏆Top performer";
+    
+}
+
+.card:first-child{
+    border:3px solid gold;
+
+}
+
+.card:nth-child(even){
+    background:#eea8e3 ;
+}
+
+.course::before{
+    content:"🎓 ";
+}
+
+.course::after{
+    content: " ✔ Certified";
+    color:green;
+}
+
+.description::first-letter{
+    font-size: 40px;
+    color:brown;
+}
+
+.enroll-button{
+    border: none;
+    background-color: blueviolet;
+    padding: 10px 15px;
+    color:white;
+    border-radius: 5px;
+}
+.enroll-button:hover{
+    background-color: aqua;
+    color:black;
+}
+
+
+#title2{
+    color:rgb(33, 18, 200);
+    text-align: center;
+}
+
+.e-cart-container{
+    display: flex;
+    text-align: center;
+
+}
+
+.p-img{
+    width:200px;
+}
+
+.products{
+    margin-top: 100px;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+
+    border: 1px solid gray;
+    padding:25px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(205, 203, 203);
+
+}
+
+.p-name{
+    color:rgb(163, 23, 131);
+}
+.p-price{
+    color:red;
+}
+
+.products:first-child::before{
+    content: "Hot Deal";
+    color:white;
+    background-color: red;
+    padding: 10px 10px;
+    border-radius: 8px;
+}
+
+.products:last-child::before{
+    content: "Limited stock";
+    color:white;
+    background-color: red;
+    padding: 10px 10px;
+    border-radius: 8px;
+
+}
+
+.products:nth-child(even){
+    background-color: lavenderblush;
+}
+
+.add-button{
+     border: none;
+    background-color: blueviolet;
+    padding: 10px 15px;
+    color:white;
+    border-radius: 5px;
+
+}
+
+.add-button:hover{
+    background-color:rgb(236, 77, 154);
+    color:black;
+}
+
+.em-container{
+    display:flex;
+    text-align:center;
+    justify-content: space-around;
+}
+
+.em-img{
+    width:200px;
+}
+
+.profile{
+
+    margin-top: 100px;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+
+    border: 1px solid gray;
+    padding:25px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgb(205, 203, 203);
+
+    
+}
+
+.em-name{
+    color:rgb(163, 23, 131);
+}
+
+.em-desc{
+    color: rgb(31, 1, 59);
+}
+
+.team-lead + .profile {
+    border: 3px solid orange;
+}
+
+.team-lead ~ .profile {
+    background: #f5f5f5;
+}
+
+.profile:first-child::before{
+    content:"Star Performer";
+     padding:10px;
+    border-radius:8px;
+    border:3px solid gold;
+    color:rgb(111, 97, 16);
+    
+}
+
+.profile:last-child::before{
+    content:"Support Team";
+     padding:10px;
+    border-radius:8px;
+    border:3px solid rgb(26, 208, 66);
+    color:rgb(111, 97, 16);
+    
+}
+

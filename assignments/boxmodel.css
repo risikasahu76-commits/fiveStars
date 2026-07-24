@@ -1,0 +1,174 @@
+.container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-top:50px;
+}
+
+.card{
+    width:400px;
+    border:none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 5px 5px 10px gray;
+    padding-bottom: 10px;
+}
+
+.card-content{
+    display: flex;
+
+}
+
+.id-tag{
+    background-color: rgb(34, 34, 125);
+    color:white;
+    margin-top: 0px;
+    text-align: center;
+    padding: 5px;
+    
+}
+
+.img-person{
+    width: 200px;
+    height: 200px;
+    margin: 0px;
+    border: 1px solid rgb(23, 23, 73);
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+
+
+
+
+.container2{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-top:50px;
+   
+}
+
+.card2{
+    width:260px;
+    height:430px;
+    border:2px solid #333;
+    border-radius:10px;
+    text-align:center;
+    padding:20px;
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:5px solid #333;
+    object-fit:cover;
+    margin-top:20px;
+}
+
+h2{
+    margin-top:20px;
+    font-size:28px;
+}
+
+.designation{
+    color:gray;
+    margin-top:5px;
+    font-size:16px;
+}
+
+hr{
+    width:70px;
+    margin:20px auto;
+}
+
+h3{
+    margin-top:15px;
+    font-size:24px;
+}
+
+.tagline{
+    color:gray;
+    margin-bottom:30px;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+td{
+    padding:7px;
+    text-align:left;
+    font-size:15px;
+}
+
+
+.bar-img{
+    width:200px;
+}
+
+
+
+
+
+.container3{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:40px;
+}
+
+.card3{
+    width:270px;
+    height:430px;
+    background:white;
+    border:2px solid black;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:3px solid black;
+    margin:0px;
+}
+
+h1{
+    font-size:28px;
+    margin:0px;
+}
+
+h2{
+    font-size:22px;
+    margin:0px;
+    
+
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+td{
+    padding:6px;
+    text-align:left;
+}
+
+ul{
+    text-align:left;
+    margin-top:20px;
+    padding-left:20px;
+}
+
+
+
+
